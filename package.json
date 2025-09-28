@@ -1,0 +1,16 @@
+{
+    "name": "chaos-impostors",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+      "dev:backend": "npm --prefix backend run dev",
+      "dev:frontend": "npm --prefix frontend run dev",
+      "dev": "npm run dev:backend & npm run dev:frontend",
+      "install:backend": "npm --prefix backend install",
+      "install:frontend": "npm --prefix frontend install",
+      "install:all": "npm i && npm run install:backend && npm run install:frontend"
+    },
+    "devDependencies": {
+      "concurrently": "^8.2.2"
+    }
+  }
